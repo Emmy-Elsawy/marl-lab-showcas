@@ -1,0 +1,4 @@
+# MARL Lab dependencies.
+# The research code itself needs: numpy, pandas, PyYAML (see root requirements.txt).
+streamlit>=1.40
+plotly>=5.24

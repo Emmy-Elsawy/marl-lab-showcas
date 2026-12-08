@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+seaborn
+PyYAML
+pytest
+# MARL Lab interactive app (apps/marl_lab)
+streamlit
+plotly

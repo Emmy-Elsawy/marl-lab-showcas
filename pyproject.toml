@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "marl-lab-showcase"
+version = "0.1.0"
+description = "Game-Theoretic Multi-Agent Reinforcement Learning: The Role of Exploration Symmetry in Independent Multi-Agent Q-Learning"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "<Your Name>"}]
+keywords = ["multi-agent", "reinforcement-learning", "game-theory", "q-learning", "streamlit"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+marl-lab = "source.apps.marl_lab.streamlit_app:main"

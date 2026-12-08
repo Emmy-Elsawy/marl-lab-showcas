@@ -1,0 +1,78 @@
+project:
+  name: "The Role of Exploration Symmetry in Independent Multi-Agent Q-Learning"
+  algorithm: "Independent Tabular Q-Learning"
+  agents: 2
+  state_representation: "Memory-One (5 states)"
+  actions_per_agent: 2
+
+games:
+  - prisoners_dilemma
+  - stag_hunt
+  - hawk_dove
+
+experiment:
+  conditions:
+    symmetric:
+      type: "symmetric_epsilon_greedy"
+      epsilon:
+        agent_1: 0.30
+        agent_2: 0.30
+    asymmetric_a:
+      type: "asymmetric_epsilon_greedy"
+      epsilon:
+        agent_1: 0.50
+        agent_2: 0.10
+    asymmetric_b:
+      type: "asymmetric_epsilon_greedy_role_reversal"
+      epsilon:
+        agent_1: 0.10
+        agent_2: 0.50
+    decaying:
+      type: "linear_epsilon_decay"
+      epsilon:
+        agent_1:
+          start: 0.55
+          end: 0.05
+        agent_2:
+          start: 0.55
+          end: 0.05
+      schedule: "linear"
+
+learning:
+  # Approved hyperparameters from Project Lead.
+  alpha: 0.10
+  gamma: 0.95
+  n_rounds_per_episode: 100
+  n_episodes: 500
+
+seeds:
+  pilot: [0, 1, 2, 3, 4]
+  main: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+
+evaluation:
+  epsilon: 0.0
+  same_evaluation_rounds_for_all_conditions: true
+  # P2 Gate 5 protocol decision: the workplan requires an identical epsilon-zero
+  # evaluation protocol for every policy but does not fix the count. Use ten
+  # evaluation episodes of 100 rounds per run (1,000 evaluation rounds/run).
+  episodes_per_run: 10
+  rounds_per_episode: 100
+
+output:
+  raw_dir: "results/raw"
+  processed_dir: "results/processed"
+  figures_dir: "results/figures"
+  round_csv_columns:
+    - game
+    - configuration
+    - seed
+    - episode
+    - round
+    - state
+    - action_1
+    - action_2
+    - reward_1
+    - reward_2
+    - epsilon_1
+    - epsilon_2
+    - done
