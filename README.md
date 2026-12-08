@@ -129,7 +129,7 @@ If you use this project in your research, please cite:
 
 ```
 @misc{marl-lab-showcase,
-  author = {<Your Name>},
+  author = Abdelrahman M. El-Essawi [0009-0008-3183-5103], Emmy El-Sawy [0009-0002-3435-3093],
   title = {MARL Lab: Game-Theoretic Multi-Agent Reinforcement Learning},
   year = {2026},
   url = {https://github.com/<your-username>/marl-lab-showcase}
