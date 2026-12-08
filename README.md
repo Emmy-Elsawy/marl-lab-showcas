@@ -18,7 +18,7 @@ An interactive research project studying how different exploration strategies af
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/marl-lab-showcase.git
+git clone https://github.com/Emmy-Elsawy/marl-lab-showcas.git
 cd marl-lab-showcase
 
 # Create and activate a virtual environment
@@ -85,10 +85,6 @@ How does the distribution and schedule of exploration between two independent Q-
 | Comparison Lab | ![Comparison Lab](ui/comparison-lab.png) |
 | Game Theory | ![Game Theory](ui/game-theory.png) |
 
-## Deploy the UI
-
-See [demo.md](demo.md) for instructions on deploying MARL Lab to Streamlit Community Cloud (free, supports private repositories).
-
 ## Repository structure
 
 ```
@@ -129,7 +125,7 @@ If you use this project in your research, please cite:
 
 ```
 @misc{marl-lab-showcase,
-  author = {<Your Name>},
+  author = Abdelrahman M. El-Essawi [0009-0008-3183-5103], Emmy El-Sawy [0009-0002-3435-3093],
   title = {MARL Lab: Game-Theoretic Multi-Agent Reinforcement Learning},
   year = {2026},
   url = {https://github.com/<your-username>/marl-lab-showcase}
