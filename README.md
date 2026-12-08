@@ -18,7 +18,7 @@ An interactive research project studying how different exploration strategies af
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/marl-lab-showcase.git
+git clone https://github.com/Emmy-Elsawy/marl-lab-showcas.git
 cd marl-lab-showcase
 
 # Create and activate a virtual environment
