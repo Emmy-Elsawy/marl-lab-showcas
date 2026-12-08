@@ -85,10 +85,6 @@ How does the distribution and schedule of exploration between two independent Q-
 | Comparison Lab | ![Comparison Lab](ui/comparison-lab.png) |
 | Game Theory | ![Game Theory](ui/game-theory.png) |
 
-## Deploy the UI
-
-See [demo.md](demo.md) for instructions on deploying MARL Lab to Streamlit Community Cloud (free, supports private repositories).
-
 ## Repository structure
 
 ```
